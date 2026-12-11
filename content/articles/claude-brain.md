@@ -13,8 +13,8 @@ context is gone. claude-brain gives Claude a durable, queryable memory.
 - An MCP server built on the official `@modelcontextprotocol/sdk`
 - Every prompt/response exchange is stored in Supabase Postgres under a
   session id, with model and metadata
-- Tools let Claude save a memory, recall a session, and run full-text
-  search across everything it has logged
+- Four tools: `save_memory`, `search_memory` (full-text search across
+  everything stored), `get_recent_memory` and `list_conversations`
 - Unit tests plus an end-to-end smoke test that drives the server over real
   MCP, run in CI on every push
 
