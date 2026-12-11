@@ -3,6 +3,8 @@ Date: 2026-07-18
 Tags: python, ai, health
 Summary: A Linux-desktop-styled sun exposure monitor using real live government UV data and real dermatological burn-time math.
 
+**Source code:** [github.com/s4239994/uvos](https://github.com/s4239994/uvos)
+
 A Linux-desktop-styled sun exposure monitor -- powered by real, live UV
 Index data from ARPANSA (Australia's radiation protection agency), not a
 simulation. Tracks your unprotected burn-time budget for your actual skin

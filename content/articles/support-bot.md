@@ -3,6 +3,8 @@ Date: 2026-07-04
 Tags: python, ai, streamlit
 Summary: A customer support assistant with sentiment detection and automatic human hand-off, running on a free local AI model.
 
+**Source code:** [github.com/s4239994/support-bot](https://github.com/s4239994/support-bot)
+
 A customer support chatbot with a real persona, sentiment detection on every
 message, and automatic hand-off to a human agent when a conversation needs
 one -- available as both a web chat and a terminal channel.

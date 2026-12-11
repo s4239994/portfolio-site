@@ -3,6 +3,8 @@ Date: 2026-07-05
 Tags: python, data, automation
 Summary: A streaming fetch-parse-clean-store pipeline with ethical scraping practices built in, not bolted on.
 
+**Source code:** [github.com/s4239994/web-scraper-pipeline](https://github.com/s4239994/web-scraper-pipeline)
+
 Streams book listings from a public scraping-practice site through a real
 fetch -> parse -> clean -> store pipeline, one item at a time -- with a live
 dashboard, audio feedback, and a local database.

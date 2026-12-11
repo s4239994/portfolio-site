@@ -3,6 +3,8 @@ Date: 2026-07-08
 Tags: python, ai, culture
 Summary: A blunt AI "vibe check" for a company's careers page -- scans for corporate-speak red flags and hands back a verdict quoting the company's own words.
 
+**Source code:** [github.com/s4239994/vibe-check](https://github.com/s4239994/vibe-check)
+
 Paste a company's careers page URL and it gets scanned for real: buzzword
 red flags, missing pay transparency, generic corporate-speak -- plus an
 AI-written verdict that quotes the company's own words back at them,

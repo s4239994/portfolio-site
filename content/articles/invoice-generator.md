@@ -3,6 +3,8 @@ Date: 2026-07-04
 Tags: python, automation, pdf
 Summary: Turns billable work into professional PDF invoices, with tax, discounts, and late fees calculated automatically.
 
+**Source code:** [github.com/s4239994/invoice-generator](https://github.com/s4239994/invoice-generator)
+
 A Python tool that takes plain CSV records of clients and billable work and
 turns them into polished PDF invoices -- with automatic tax, discount, and
 late-fee logic, and optional one-click emailing to the client.

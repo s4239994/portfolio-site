@@ -3,6 +3,8 @@ Date: 2026-07-05
 Tags: python, ai, nlp
 Summary: Scores a resume against a job description using exact skill matching, semantic search, and an interactive concept graph.
 
+**Source code:** [github.com/s4239994/resume-screener](https://github.com/s4239994/resume-screener)
+
 Upload a resume and a job description and get a match score blending exact
 skill overlap, semantically related skills, and years of experience -- plus
 an interactive graph showing how everything connects.

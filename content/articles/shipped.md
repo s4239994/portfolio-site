@@ -3,6 +3,8 @@ Date: 2026-07-18
 Tags: python, ai, productivity
 Summary: A Rovo Agent concept for Atlassian -- turns your Jira ticket history into a shareable, Spotify-Wrapped-style sprint recap.
 
+**Source code:** [github.com/s4239994/shipped](https://github.com/s4239994/shipped)
+
 Turns raw Jira ticket history into a shareable sprint recap -- Spotify
 Wrapped energy, but for what you actually shipped. Real stats computed
 from real ticket data, plus an AI-written recap that's told never to

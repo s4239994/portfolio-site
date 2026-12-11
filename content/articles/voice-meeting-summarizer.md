@@ -3,6 +3,8 @@ Date: 2026-07-03
 Tags: python, ai, streamlit
 Summary: Upload a meeting recording and get a transcript, summary, and action items -- fully offline, for free.
 
+**Source code:** [github.com/s4239994/voice-meeting-summarizer](https://github.com/s4239994/voice-meeting-summarizer)
+
 A Streamlit web app that turns a recorded meeting into a clean transcript, a
 short summary, and a checklist of action items -- with automatic translation
 if someone spoke a different language.

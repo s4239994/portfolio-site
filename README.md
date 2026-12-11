@@ -62,9 +62,8 @@ need Contentful at all to use this. To pull content from Contentful instead:
 
 ## Auto-deploy on every push
 
-`.github/workflows/deploy-portfolio.yml` (at the repo root) rebuilds and
-republishes the site automatically whenever anything under `portfolio-site/`
-changes on the `main` branch. The very first time, you need to turn on GitHub
+`.github/workflows/deploy.yml` rebuilds and republishes the site
+automatically whenever anything changes on the `main` branch. The very first time, you need to turn on GitHub
 Pages for the repo:
 
 1. On GitHub, go to the repo's **Settings → Pages**
@@ -81,7 +80,7 @@ rebuild, without touching any code:
 1. In GitHub, create a Personal Access Token with `repo` scope (Settings →
    Developer settings → Personal access tokens)
 2. In Contentful, go to Settings → Webhooks → Add webhook
-   - URL: `https://api.github.com/repos/s4239994/My-portfolio/dispatches`
+   - URL: `https://api.github.com/repos/s4239994/portfolio-site/dispatches`
    - Method: POST
    - Headers: `Authorization: Bearer <your GitHub token>`,
      `Accept: application/vnd.github+json`
