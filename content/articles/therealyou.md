@@ -25,14 +25,19 @@ into, and pays you out only when you finish it.
   WebGL lightning) and Legends (your favourite motivation reels via
   official embeds)
 
-## What's next
+## Squad and the Android app
 
-A Squad mode for studying with friends or people from the same uni, with
-chat capped at a few messages an hour during a session. After that, a
-Capacitor phone app for Android that genuinely blocks other apps and only
-lets gatekeepers' calls through.
+Squads let students lock in together: invite links, discovery by subject
+and uni, live timers for every member, and a chat limit of 1-10 texts an
+hour during a session that is enforced inside Postgres, not the browser.
+
+The Android app goes further than a website can: a native Capacitor
+plugin blocks every other app for the session, a call-screening service
+lets only your chosen gatekeepers ring through, and Do Not Disturb keeps
+notifications quiet until the timer ends.
 
 ## Stack
 
 React 19, TypeScript, Vite, Tailwind CSS 4, React Bits animated components,
-Audius and MangaDex APIs, Vitest, GitHub Actions and Pages.
+Supabase (Postgres, RLS, Realtime), Capacitor with a native Java plugin,
+Audius and MangaDex APIs, Vitest, PGlite, GitHub Actions and Pages.
